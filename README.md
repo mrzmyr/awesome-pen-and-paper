@@ -24,6 +24,7 @@ If you see a <b>*</b>, that means the product has a paid plan.
 - https://www.dungeonfog.com*
 - https://www.wonderdraft.net
 - https://dungeondraft.net*
+- https://fantasygen.net
 
 ### 3D Generator
 
